@@ -9,6 +9,10 @@
   通过 Docker Compose 部署在自有服务器上。
 </p>
 
+<p align="center">
+  <a href="https://northbound-atelier.github.io/homeops/">访问官网</a> · <a href="https://github.com/Northbound-Atelier">Northbound Atelier</a>
+</p>
+
 ### 网络拓扑与主机遥测
 
 通过 OpenWrt API 和 SNMPv3 查看网络设备与链路，用 Linux Agent 采集主机指标和 Docker 服务状态。接入 Proxmox VE，关联宿主机、QEMU 虚拟机、LXC 容器与虚拟网桥。

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HomeOps — 一套自托管的家庭基础设施运维平台。网络拓扑、告警工单、变更仿真与本地 AI 推理，放进同一个控制台。">
+  <title>HomeOps · 家庭基础设施运维 — Northbound Atelier</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header" data-header>
+    <a class="wordmark" href="#top" aria-label="HomeOps 首页">
+      <span class="wordmark-name">HomeOps</span>
+      <span class="wordmark-atelier">Northbound Atelier</span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#capabilities">能力</a>
+      <a href="#principles">原则</a>
+      <a href="#roadmap">路线</a>
+      <a class="nav-github" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Northbound Atelier · Home Infrastructure</p>
+        <h1 class="hero-title reveal">把家里的网络、服务器和 AI，<br>放进同一个控制台。</h1>
+        <p class="hero-lede reveal">HomeOps 是一套自托管的家庭基础设施运维平台。一台服务器，一个 Docker Compose，覆盖网络与主机观测、故障追踪、配置变更和本地推理。</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-solid" href="#capabilities">了解能力</a>
+          <a class="btn btn-ghost" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">查看仓库</a>
+        </div>
+      </div>
+      <p class="hero-scrollhint" aria-hidden="true">向下滚动</p>
+    </section>
+
+    <!-- Poster -->
+    <section class="poster reveal" aria-label="HomeOps 产品海报">
+      <img src="assets/homeops-poster.png" alt="HomeOps · Northbound Atelier — 书桌上的家庭网络与服务器设备">
+    </section>
+
+    <!-- Intro statement -->
+    <section class="statement">
+      <p class="statement-text reveal">设备在不在线，只是开始。<br>HomeOps 回答的是后面几个问题——<em>哪里坏了、谁受影响、该先查什么，改完之后有没有真正恢复。</em></p>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="capabilities" id="capabilities">
+      <header class="section-head reveal">
+        <p class="section-kicker">Capabilities</p>
+        <h2>四件事，一件做透了再做下一件</h2>
+      </header>
+
+      <article class="cap reveal">
+        <div class="cap-index" aria-hidden="true">01</div>
+        <div class="cap-body">
+          <h3>看清楚<span class="cap-sub">网络拓扑与主机遥测</span></h3>
+          <p>通过 OpenWrt API 与 SNMPv3 认识每一台网络设备和每一条链路；Linux Agent 采集主机指标与 Docker 服务状态；接入 Proxmox VE，把宿主机、QEMU 虚拟机、LXC 容器和虚拟网桥连成同一张图。</p>
+          <ul class="cap-tags">
+            <li>OpenWrt</li><li>SNMPv3</li><li>Linux Agent</li><li>Proxmox VE</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cap reveal">
+        <div class="cap-index" aria-hidden="true">02</div>
+        <div class="cap-body">
+          <h3>查明白<span class="cap-sub">告警关联与故障复测</span></h3>
+          <p>Ping、DNS、TCP、HTTP 四种探测配合主机指标，分清是链路、解析还是服务的问题。重复告警自动去重，相关告警归入同一张工单；每次处置都留下探测证据，恢复之后用同一条件复测。</p>
+          <ul class="cap-tags">
+            <li>主动探测</li><li>告警归并</li><li>工单闭环</li><li>同源复测</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cap reveal">
+        <div class="cap-index" aria-hidden="true">03</div>
+        <div class="cap-body">
+          <h3>改得稳<span class="cap-sub">变更仿真与服务部署</span></h3>
+          <p>改之前先模拟。对比配置快照，预演一次链路中断或设备下线会波及哪些服务。DNS 与 DHCP 变更经过白名单校验和人工审批才执行；家庭服务按模板部署、更新和回滚，不提供任意 Shell。</p>
+          <ul class="cap-tags">
+            <li>配置快照</li><li>影响仿真</li><li>白名单审批</li><li>模板部署</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="cap reveal">
+        <div class="cap-index" aria-hidden="true">04</div>
+        <div class="cap-body">
+          <h3>想得深<span class="cap-sub">Ollama 本地推理网关</span></h3>
+          <p>模型不出家门。管理本地模型的下载、切换与驻留；内网应用凭独立令牌调用流式推理与 Embeddings，按应用控制模型授权与配额。运维诊断可以引用你授权的运行手册和历史工单。</p>
+          <ul class="cap-tags">
+            <li>Ollama</li><li>流式推理</li><li>Embeddings</li><li>应用配额</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- Principles -->
+    <section class="principles" id="principles">
+      <header class="section-head reveal">
+        <p class="section-kicker">Principles</p>
+        <h2>三条不让步的原则</h2>
+      </header>
+      <div class="principle-grid">
+        <article class="principle reveal">
+          <h3>不知道，就说不知道</h3>
+          <p>真实设备的协议和能力千差万别。拿不到的数据显示「未知」，不支持的标注「不支持」——不填零，更不假装一切正常。</p>
+        </article>
+        <article class="principle reveal">
+          <h3>AI 是助手，不是前提</h3>
+          <p>家庭 AI 是第一个参考应用，可以辅助诊断。关掉它，监控、告警、工单和人工复测照常独立运行。</p>
+        </article>
+        <article class="principle reveal">
+          <h3>每一次改动都有授权</h3>
+          <p>白名单校验、人工审批、执行读回、失败处置。自动化可以很快，但绝不能失控。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="roadmap" id="roadmap">
+      <header class="section-head reveal">
+        <p class="section-kicker">Roadmap</p>
+        <h2>三个版本，一步一步来</h2>
+      </header>
+      <ol class="roadmap-list">
+        <li class="roadmap-item reveal">
+          <span class="roadmap-tag">V0.1</span>
+          <div>
+            <h3>先看清，再处理</h3>
+            <p>单站点本地部署。接入 Linux Agent、OpenWrt 与 SNMPv3；观察家庭网络与主机；打通告警工单闭环与配置快照；可选的 AI 诊断与本地推理网关。</p>
+          </div>
+        </li>
+        <li class="roadmap-item reveal">
+          <span class="roadmap-tag">V0.5</span>
+          <div>
+            <h3>在边界内动手</h3>
+            <p>可审计的受控 DNS 变更与仿真；Proxmox VE 只读观察；独立执行器部署 Ollama；模型管理、流式推理和私有运维知识检索。</p>
+          </div>
+        </li>
+        <li class="roadmap-item reveal">
+          <span class="roadmap-tag">V1.0</span>
+          <div>
+            <h3>扩大范围，不放宽安全</h3>
+            <p>多站点私网、三视图与影响分析；受控设备变更和 PVE 虚拟机操作；受控家庭服务模板；多模型节点与授权 AI 协同诊断。</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Closing -->
+    <section class="closing">
+      <p class="closing-line reveal">家庭基础设施，也值得被认真对待。</p>
+      <a class="btn btn-solid reveal" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">在 GitHub 上关注 HomeOps</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="wordmark-name">HomeOps</span>
+      <span class="wordmark-atelier">Northbound Atelier</span>
+    </div>
+    <p class="footer-note">自托管 · 本地私网优先 · 以 Docker Compose 部署</p>
+    <a class="footer-link" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">github.com/Northbound-Atelier/homeops</a>
+  </footer>
+
+</body>
+</html>

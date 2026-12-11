@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HomeOps — 一套自托管的家庭基础设施运维平台。网络拓扑、告警工单、变更仿真与本地 AI 推理，放进同一个控制台。">
-  <title>HomeOps · 家庭基础设施运维 — Northbound Atelier</title>
+  <meta name="description" content="HomeOps — 家庭私有 AI 时代的管理平台。网络、服务器、AI 工作站、笔记本与闲置设备，在一个控制台里被看见、被管理、被盘活。">
+  <title>HomeOps · 你的家，你的算力 — Northbound Atelier</title>
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
 </head>
@@ -16,9 +16,9 @@
       <span class="wordmark-atelier">Northbound Atelier</span>
     </a>
     <nav class="site-nav" aria-label="页面导航">
+      <a href="#devices">设备</a>
       <a href="#capabilities">能力</a>
-      <a href="#principles">原则</a>
-      <a href="#roadmap">路线</a>
+      <a href="#promises">承诺</a>
       <a class="nav-github" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
@@ -28,12 +28,12 @@
     <!-- Hero -->
     <section class="hero">
       <div class="hero-inner">
-        <p class="eyebrow reveal">Northbound Atelier · Home Infrastructure</p>
-        <h1 class="hero-title reveal">把家里的网络、服务器和 AI，<br>放进同一个控制台。</h1>
-        <p class="hero-lede reveal">HomeOps 是一套自托管的家庭基础设施运维平台。一台服务器，一个 Docker Compose，覆盖网络与主机观测、故障追踪、配置变更和本地推理。</p>
+        <p class="eyebrow reveal">Northbound Atelier · 家庭私有 AI 管理平台</p>
+        <h1 class="hero-title reveal">你家里的算力，<br>早该有一个大脑。</h1>
+        <p class="hero-lede reveal">路由器、服务器、NAS、AI 工作站、笔记本，还有抽屉里吃灰的旧手机——HomeOps 把它们接进同一个控制台，被看见、被管理、被盘活。数据不出家门，一切由你做主。</p>
         <div class="hero-actions reveal">
-          <a class="btn btn-solid" href="#capabilities">了解能力</a>
-          <a class="btn btn-ghost" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">查看仓库</a>
+          <a class="btn btn-solid" href="#devices">看看它管什么</a>
+          <a class="btn btn-ghost" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">GitHub 仓库</a>
         </div>
       </div>
       <p class="hero-scrollhint" aria-hidden="true">向下滚动</p>
@@ -44,120 +44,113 @@
       <img src="assets/homeops-poster.png" alt="HomeOps · Northbound Atelier — 书桌上的家庭网络与服务器设备">
     </section>
 
-    <!-- Intro statement -->
+    <!-- Statement -->
     <section class="statement">
-      <p class="statement-text reveal">设备在不在线，只是开始。<br>HomeOps 回答的是后面几个问题——<em>哪里坏了、谁受影响、该先查什么，改完之后有没有真正恢复。</em></p>
+      <p class="statement-text reveal">手机越换越多，硬盘越攒越大，GPU 越来越强——<em>一个普通家庭的算力，早已超过十年前的一家小公司。</em>只是这些设备各自为战，没人为它们负责。HomeOps 让它们成为一个整体。</p>
+    </section>
+
+    <!-- Devices -->
+    <section class="devices" id="devices">
+      <header class="section-head reveal">
+        <p class="section-kicker">One Console, Every Device</p>
+        <h2>家里的每一台设备，都归它管</h2>
+      </header>
+      <div class="device-grid">
+        <article class="device reveal">
+          <h3>家庭网络</h3>
+          <p>路由器、Mesh、交换机。哪台设备在线、哪条链路抖动、谁在占满带宽，拓扑图上一眼看清。</p>
+        </article>
+        <article class="device reveal">
+          <h3>服务器与 NAS</h3>
+          <p>自建服务器、存储和上面的每一个服务。CPU、内存、磁盘、Docker 容器的状态，实时在案。</p>
+        </article>
+        <article class="device reveal">
+          <h3>AI 工作站</h3>
+          <p>你的 GPU 不再只属于训练任务。本地大模型由 HomeOps 统一托管，变成全家可用的 AI 能力。</p>
+        </article>
+        <article class="device reveal">
+          <h3>笔记本与台式机</h3>
+          <p>家里的每台电脑都是可管理的节点，而不是散落在各房间里的信息孤岛。</p>
+        </article>
+        <article class="device reveal">
+          <h3>闲置电子设备</h3>
+          <p>旧手机、旧平板、退役的迷你主机。接入 HomeOps，它们重新变成传感器、监控屏或边缘节点。</p>
+        </article>
+        <article class="device reveal device-more">
+          <h3>以及未来的每一台</h3>
+          <p>新设备进家门的那天，就是它被发现、登记并开始被管理的那天。</p>
+        </article>
+      </div>
     </section>
 
     <!-- Capabilities -->
     <section class="capabilities" id="capabilities">
       <header class="section-head reveal">
-        <p class="section-kicker">Capabilities</p>
-        <h2>四件事，一件做透了再做下一件</h2>
+        <p class="section-kicker">What It Does For You</p>
+        <h2>它为你做的四件事</h2>
       </header>
 
       <article class="cap reveal">
         <div class="cap-index" aria-hidden="true">01</div>
         <div class="cap-body">
-          <h3>看清楚<span class="cap-sub">网络拓扑与主机遥测</span></h3>
-          <p>通过 OpenWrt API 与 SNMPv3 认识每一台网络设备和每一条链路；Linux Agent 采集主机指标与 Docker 服务状态；接入 Proxmox VE，把宿主机、QEMU 虚拟机、LXC 容器和虚拟网桥连成同一张图。</p>
-          <ul class="cap-tags">
-            <li>OpenWrt</li><li>SNMPv3</li><li>Linux Agent</li><li>Proxmox VE</li>
-          </ul>
+          <h3>全景掌控<span class="cap-sub">整个家，一张图</span></h3>
+          <p>每一台设备、每一条链路、每一个正在运行的服务，实时呈现在同一个视图里。不用再分别登录路由器后台、NAS 面板和虚拟化管理页——打开 HomeOps，家就在你眼前。</p>
         </div>
       </article>
 
       <article class="cap reveal">
         <div class="cap-index" aria-hidden="true">02</div>
         <div class="cap-body">
-          <h3>查明白<span class="cap-sub">告警关联与故障复测</span></h3>
-          <p>Ping、DNS、TCP、HTTP 四种探测配合主机指标，分清是链路、解析还是服务的问题。重复告警自动去重，相关告警归入同一张工单；每次处置都留下探测证据，恢复之后用同一条件复测。</p>
-          <ul class="cap-tags">
-            <li>主动探测</li><li>告警归并</li><li>工单闭环</li><li>同源复测</li>
-          </ul>
+          <h3>故障先知<span class="cap-sub">哪里坏了，先知道</span></h3>
+          <p>网络断了，是宽带的问题、DNS 的问题，还是某个服务自己崩了？HomeOps 主动探测、自动分辨，把相关的异常归并成一张有始有终的工单。修好之后，它还会用同样的条件再测一遍，确认真的恢复了。</p>
         </div>
       </article>
 
       <article class="cap reveal">
         <div class="cap-index" aria-hidden="true">03</div>
         <div class="cap-body">
-          <h3>改得稳<span class="cap-sub">变更仿真与服务部署</span></h3>
-          <p>改之前先模拟。对比配置快照，预演一次链路中断或设备下线会波及哪些服务。DNS 与 DHCP 变更经过白名单校验和人工审批才执行；家庭服务按模板部署、更新和回滚，不提供任意 Shell。</p>
-          <ul class="cap-tags">
-            <li>配置快照</li><li>影响仿真</li><li>白名单审批</li><li>模板部署</li>
-          </ul>
+          <h3>安心变更<span class="cap-sub">改之前，先演练</span></h3>
+          <p>想调整网络或服务？先模拟一遍：这次改动会影响什么，谁会中断。变更经过你批准才执行，每一步留下记录，出了问题可以回滚。自动化很快，但方向盘始终在你手里。</p>
         </div>
       </article>
 
       <article class="cap reveal">
         <div class="cap-index" aria-hidden="true">04</div>
         <div class="cap-body">
-          <h3>想得深<span class="cap-sub">Ollama 本地推理网关</span></h3>
-          <p>模型不出家门。管理本地模型的下载、切换与驻留；内网应用凭独立令牌调用流式推理与 Embeddings，按应用控制模型授权与配额。运维诊断可以引用你授权的运行手册和历史工单。</p>
-          <ul class="cap-tags">
-            <li>Ollama</li><li>流式推理</li><li>Embeddings</li><li>应用配额</li>
-          </ul>
+          <h3>私有 AI<span class="cap-sub">数据，不出家门</span></h3>
+          <p>本地大模型跑在你自己的 GPU 上。家里的应用通过统一的推理网关调用 AI，每个应用有独立的钥匙和用量上限。它还能读懂你的运维笔记和历史工单，成为真正懂这个家的助手。</p>
         </div>
       </article>
     </section>
 
-    <!-- Principles -->
-    <section class="principles" id="principles">
+    <!-- Promises -->
+    <section class="principles" id="promises">
       <header class="section-head reveal">
-        <p class="section-kicker">Principles</p>
-        <h2>三条不让步的原则</h2>
+        <p class="section-kicker">Our Promises</p>
+        <h2>三条承诺</h2>
       </header>
       <div class="principle-grid">
         <article class="principle reveal">
-          <h3>不知道，就说不知道</h3>
-          <p>真实设备的协议和能力千差万别。拿不到的数据显示「未知」，不支持的标注「不支持」——不填零，更不假装一切正常。</p>
+          <h3>你的数据，留在你家</h3>
+          <p>HomeOps 自托管在你自己的服务器上，监控数据、推理请求、运维记录都不经过任何第三方云。</p>
         </article>
         <article class="principle reveal">
-          <h3>AI 是助手，不是前提</h3>
-          <p>家庭 AI 是第一个参考应用，可以辅助诊断。关掉它，监控、告警、工单和人工复测照常独立运行。</p>
+          <h3>不知道，就直说</h3>
+          <p>拿不到的数据，界面显示「未知」；不支持的功能，标注「不支持」。不填零，不粉饰，不假装一切正常。</p>
         </article>
         <article class="principle reveal">
-          <h3>每一次改动都有授权</h3>
-          <p>白名单校验、人工审批、执行读回、失败处置。自动化可以很快，但绝不能失控。</p>
+          <h3>AI 可以关掉</h3>
+          <p>AI 是这个家的助手，不是这个家的前提。关掉它，监控、告警、工单和每一次人工复测照常运转。</p>
         </article>
       </div>
     </section>
 
-    <!-- Roadmap -->
-    <section class="roadmap" id="roadmap">
-      <header class="section-head reveal">
-        <p class="section-kicker">Roadmap</p>
-        <h2>三个版本，一步一步来</h2>
-      </header>
-      <ol class="roadmap-list">
-        <li class="roadmap-item reveal">
-          <span class="roadmap-tag">V0.1</span>
-          <div>
-            <h3>先看清，再处理</h3>
-            <p>单站点本地部署。接入 Linux Agent、OpenWrt 与 SNMPv3；观察家庭网络与主机；打通告警工单闭环与配置快照；可选的 AI 诊断与本地推理网关。</p>
-          </div>
-        </li>
-        <li class="roadmap-item reveal">
-          <span class="roadmap-tag">V0.5</span>
-          <div>
-            <h3>在边界内动手</h3>
-            <p>可审计的受控 DNS 变更与仿真；Proxmox VE 只读观察；独立执行器部署 Ollama；模型管理、流式推理和私有运维知识检索。</p>
-          </div>
-        </li>
-        <li class="roadmap-item reveal">
-          <span class="roadmap-tag">V1.0</span>
-          <div>
-            <h3>扩大范围，不放宽安全</h3>
-            <p>多站点私网、三视图与影响分析；受控设备变更和 PVE 虚拟机操作；受控家庭服务模板；多模型节点与授权 AI 协同诊断。</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
     <!-- Closing -->
     <section class="closing">
-      <p class="closing-line reveal">家庭基础设施，也值得被认真对待。</p>
-      <a class="btn btn-solid reveal" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">在 GitHub 上关注 HomeOps</a>
+      <p class="closing-kicker reveal">Roadmap · V0.1 → V1.0</p>
+      <p class="closing-line reveal">从看清一个家，到管好每个家。</p>
+      <p class="closing-sub reveal">首个版本聚焦单站点的观测与故障闭环，随后带来受控变更与多模型协同。HomeOps 和家庭一起，一步一步长大。</p>
+      <a class="btn btn-solid reveal" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">在 GitHub 上关注进展</a>
     </section>
 
   </main>
@@ -167,7 +160,7 @@
       <span class="wordmark-name">HomeOps</span>
       <span class="wordmark-atelier">Northbound Atelier</span>
     </div>
-    <p class="footer-note">自托管 · 本地私网优先 · 以 Docker Compose 部署</p>
+    <p class="footer-note">你的家，你的算力，你的规则。</p>
     <a class="footer-link" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">github.com/Northbound-Atelier/homeops</a>
   </footer>
 

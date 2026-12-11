@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="HomeOps — 家庭私有 AI 时代的管理平台。网络、服务器、AI 工作站、笔记本与闲置设备，在一个控制台里被看见、被管理、被盘活。">
   <title>HomeOps · 你的家，你的算力 — Northbound Atelier</title>
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=3">
+  <script src="assets/site.js?v=3" defer></script>
 </head>
 <body>
 
@@ -18,6 +18,7 @@
     <nav class="site-nav" aria-label="页面导航">
       <a href="#devices">设备</a>
       <a href="#capabilities">能力</a>
+      <a href="#playground">演示</a>
       <a href="#promises">承诺</a>
       <a class="nav-github" href="https://github.com/Northbound-Atelier/homeops" target="_blank" rel="noopener">GitHub</a>
     </nav>
@@ -119,6 +120,77 @@
         <div class="cap-body">
           <h3>私有 AI<span class="cap-sub">数据，不出家门</span></h3>
           <p>本地大模型跑在你自己的 GPU 上。家里的应用通过统一的推理网关调用 AI，每个应用有独立的钥匙和用量上限。它还能读懂你的运维笔记和历史工单，成为真正懂这个家的助手。</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Playground -->
+    <section class="playground" id="playground">
+      <header class="section-head reveal">
+        <p class="section-kicker">Try It, Right Here</p>
+        <h2>不用安装，先在这里摸一摸</h2>
+        <p class="section-sub">下面是三个可以上手的小演示，数据和设备都是虚构的，但流程就是 HomeOps 每天在做的事。</p>
+      </header>
+
+      <!-- Demo 1: Topology -->
+      <article class="demo reveal">
+        <header class="demo-head">
+          <span class="demo-index">演示 01</span>
+          <h3>一张会呼吸的家庭拓扑</h3>
+          <p>点一点任意一台设备，看看 HomeOps 眼中的它。</p>
+        </header>
+        <div class="topo-wrap">
+          <svg class="topo" viewBox="0 0 900 520" role="group" aria-label="家庭网络拓扑示意图" data-topo>
+            <g class="topo-links" data-topo-links></g>
+            <g class="topo-nodes" data-topo-nodes></g>
+          </svg>
+          <aside class="topo-panel" data-topo-panel aria-live="polite">
+            <p class="topo-panel-kicker">设备详情</p>
+            <h4 data-panel-name>—</h4>
+            <p class="topo-panel-role" data-panel-role></p>
+            <p class="topo-panel-status"><span class="status-dot" data-panel-dot></span><span data-panel-status>—</span></p>
+            <div class="topo-panel-metrics" data-panel-metrics></div>
+            <p class="topo-panel-note" data-panel-note></p>
+          </aside>
+        </div>
+      </article>
+
+      <!-- Demo 2: Incident -->
+      <article class="demo reveal">
+        <header class="demo-head">
+          <span class="demo-index">演示 02</span>
+          <h3>一次断网，从告警到复测</h3>
+          <p>按下按钮，看 HomeOps 怎样把一次故障走完整。</p>
+        </header>
+        <div class="console" data-incident>
+          <div class="console-bar">
+            <span class="console-dot"></span><span class="console-dot"></span><span class="console-dot"></span>
+            <span class="console-title">homeops · 工单推演</span>
+            <button class="console-btn" type="button" data-incident-run>制造一次故障</button>
+          </div>
+          <div class="console-body" data-incident-log>
+            <p class="log-line log-dim">演示待命中。家里的 9 台设备一切正常。</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Demo 3: AI -->
+      <article class="demo reveal">
+        <header class="demo-head">
+          <span class="demo-index">演示 03</span>
+          <h3>问一句，它真的懂这个家</h3>
+          <p>诊断助手读过你的拓扑、告警和历史工单——回答里全是这个家自己的上下文。</p>
+        </header>
+        <div class="console" data-ai>
+          <div class="console-bar">
+            <span class="console-dot"></span><span class="console-dot"></span><span class="console-dot"></span>
+            <span class="console-title">homeops · 本地推理</span>
+            <button class="console-btn" type="button" data-ai-run>问它一个问题</button>
+          </div>
+          <div class="console-body">
+            <p class="chat-q">昨晚两点，书房为什么断网了？</p>
+            <p class="chat-a" data-ai-answer><span class="chat-cursor" data-ai-cursor></span></p>
+          </div>
         </div>
       </article>
     </section>
